@@ -21,3 +21,8 @@ posts:
     slug:
     subtitle:
     filepath: src/content/posts/workout-timer.md
+  - date: 2026-12-24
+    title: I kept falling off my bike
+    slug:
+    subtitle:
+    filepath: src/content/posts/i-kept-falling-off-my-bike.md
