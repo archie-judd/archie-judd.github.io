@@ -213,19 +213,19 @@ function generatePostNavigation(post, posts) {
   let navHTML = '<div class="post-nav-container">';
 
   if (currentIndex > 0) {
-    const prevPost = posts[currentIndex - 1];
+    const newerPost = posts[currentIndex - 1];
     navHTML += `
       <div class="post-nav-left">
-        <a href="/${prevPost.path}/" class="nav-button">Previous</a>
+        <a href="/${newerPost.path}/" class="nav-button">Newer</a>
       </div>
     `;
   }
 
   if (currentIndex < posts.length - 1) {
-    const nextPost = posts[currentIndex + 1];
+    const olderPost = posts[currentIndex + 1];
     navHTML += `
       <div class="post-nav-right">
-        <a href="/${nextPost.path}/" class="nav-button">Next</a>
+        <a href="/${olderPost.path}/" class="nav-button">Older</a>
       </div>
     `;
   }
